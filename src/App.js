@@ -1,25 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import ProductName from './components/Name';
+import ProductPrice from './components/Price';
+import ProductDescription from './components/Description';
+import ProductImage from './components/Images';
+import product from './product';
 
-function App() {
+const App = () => {
+  const prenom = "Votre Prenom";
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ textAlign: 'center' }}>
+      <h1>Produit</h1>
+      <div style={{ border: '1px solid #ccc', padding: '20px', display: 'inline-block' }}>
+        <ProductName />
+        <ProductPrice />
+        <ProductDescription />
+        <ProductImage />
+      </div>
     </div>
   );
-}
+};
 
 export default App;
